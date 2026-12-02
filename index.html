@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy 2nd Birthday, Nithik Prabu! 🎂✨ Interactive 3D Card</title>
+  <meta name="description" content="Tap to open Nithik Prabu’s Royal 3D Birthday Card! Explore 3D photo & video memories, pop balloons, blow out the candle, and tap Like to send your birthday love!" />
+  <meta name="theme-color" content="#071022" />
+
+  <!-- WhatsApp / Open Graph Rich Preview Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nithik Prabu’s 2nd Birthday" />
+  <meta property="og:title" content="🎂 Happy 2nd Birthday, Nithik Prabu! ✨ Interactive 3D Card" />
+  <meta property="og:description" content="Tap to open Nithik’s Royal 3D Birthday Card, explore memories, blow out the candle & tap ❤️ Like to send your blessings!" />
+  <meta property="og:url" content="https://dprabu73-sys.github.io/nithik-2nd-birthday/" />
+  <meta property="og:image" content="https://dprabu73-sys.github.io/nithik-2nd-birthday/assets/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🎂 Happy 2nd Birthday, Nithik Prabu! ✨ Interactive 3D Card" />
+  <meta name="twitter:description" content="Tap to open Nithik’s Royal 3D Birthday Card, explore memories & send your birthday love!" />
+  <meta name="twitter:image" content="https://dprabu73-sys.github.io/nithik-2nd-birthday/assets/og-preview.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Fullscreen 3D WebGL Celebration World -->
+  <canvas id="stage-canvas" aria-label="Interactive 3D Birthday Celebration for Nithik Prabu"></canvas>
+
+  <!-- Subtle vignette & warm atmospheric light overlay -->
+  <div class="cinema-vignette" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       ACT 0: 3D LUXURY FOIL-STAMPED FOLDING BIRTHDAY CARD COVER
+       ========================================================= -->
+  <section id="card-cover-overlay" class="cover-overlay" aria-label="3D Birthday Card Cover">
+    <div class="cover-ambient-title">
+      <span class="sparkle-dot">✦</span>
+      A Royal 3D Birthday Keepsake
+      <span class="sparkle-dot">✦</span>
+    </div>
+
+    <div class="card-3d-scene" id="card-3d-scene">
+      <div class="birthday-card-3d" id="birthday-card-3d">
+        <!-- Inside Right Page (Revealed as Cover Unfolds) -->
+        <div class="card-inside-right">
+          <div class="inside-portal-glow"></div>
+          <div class="inside-ornament-border">
+            <div class="inside-crown">👑</div>
+            <p class="inside-script">Happy 2nd Birthday</p>
+            <h2 class="inside-name">Nithik Prabu</h2>
+            <p class="inside-dedication" id="cover-inside-wish">
+              Two magical years ago, our brightest little star arrived and filled every moment with laughter, wonder, and endless love.
+            </p>
+            <div class="inside-divider"><span>✦</span></div>
+            <p class="inside-sign" id="cover-inside-sign">With All Our Love, Always</p>
+          </div>
+        </div>
+
+        <!-- Front Cover Leaf (Hinges open 165deg in 3D!) -->
+        <div class="card-cover-leaf" id="card-cover-leaf">
+          <!-- Outer Front Cover -->
+          <div class="card-face card-front">
+            <div class="foil-sheen" id="foil-sheen"></div>
+            <div class="card-gold-frame">
+              <div class="corner-flourish tl"></div>
+              <div class="corner-flourish tr"></div>
+              <div class="corner-flourish bl"></div>
+              <div class="corner-flourish br"></div>
+
+              <!-- Top Crown & Marquee 2 Badge -->
+              <div class="cover-top-emblem">
+                <svg class="crown-svg" viewBox="0 0 80 46" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="goldGrad" x1="0" y1="0" x2="80" y2="46" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#fff4c2" />
+                      <stop offset="45%" stop-color="#f6c453" />
+                      <stop offset="100%" stop-color="#c9871c" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M8 38L4 14L22 24L40 6L58 24L76 14L72 38H8Z" fill="url(#goldGrad)" stroke="#fff6d1" stroke-width="1.5" stroke-linejoin="round"/>
+                  <rect x="10" y="39" width="60" height="5" rx="2.5" fill="url(#goldGrad)"/>
+                  <circle cx="4" cy="12" r="3.2" fill="#fff3c4"/>
+                  <circle cx="40" cy="4.5" r="4" fill="#fff3c4"/>
+                  <circle cx="76" cy="12" r="3.2" fill="#fff3c4"/>
+                  <circle cx="40" cy="28" r="3.2" fill="#2f7ae5"/>
+                  <circle cx="24" cy="31" r="2.2" fill="#ff6b6b"/>
+                  <circle cx="56" cy="31" r="2.2" fill="#ff6b6b"/>
+                </svg>
+                <div class="cover-eyebrow">CELEBRATING TWO MAGICAL YEARS</div>
+              </div>
+
+              <!-- Circular Gold-Rimmed Portrait Medallion -->
+              <div class="cover-portrait-ring">
+                <div class="portrait-halo"></div>
+                <img id="cover-hero-img" alt="Nithik Prabu's 2nd Birthday Portrait" />
+                <div class="marquee-two-seal">2</div>
+              </div>
+
+              <!-- Royal Foil Typography -->
+              <div class="cover-typography">
+                <div class="cover-script">Happy 2nd Birthday</div>
+                <h1 class="cover-title">Nithik Prabu</h1>
+                <p class="cover-sub">Our Little Prince • Enchanted Jungle Celebration</p>
+              </div>
+
+              <!-- Interactive Gold Wax Seal Trigger -->
+              <button class="wax-seal-btn" id="btn-open-movie" type="button">
+                <span class="seal-glow"></span>
+                <span class="seal-icon">✨</span>
+                <span class="seal-label">Open 3D Card &amp; Play Movie</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Inner Left Face (Visible as Cover Swings Open) -->
+          <div class="card-face card-inner-left">
+            <div class="inner-left-frame">
+              <div class="inner-star-pattern">✦ ✧ ★ ✧ ✦</div>
+              <p class="inner-quote">
+                “May your path forever shine with joy, curiosity, courage, and the warmest blessings.”
+              </p>
+              <div class="inner-mini-badge">EST. DEC 2024 • TURNING 2</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Book Spine & Gilded Edges -->
+        <div class="card-spine"></div>
+        <div class="card-pages-edge"></div>
+      </div>
+    </div>
+
+    <div class="cover-secondary-actions">
+      <button class="glass-pill like-pill" id="btn-cover-like" type="button">
+        <span class="heart-ico">🤍</span>
+        <span class="like-text">Like &amp; Bless</span>
+        <span class="count-chip" data-like-count>0</span>
+      </button>
+      <button class="glass-pill" id="btn-open-explore" type="button">
+        <span>🧭</span> Explore 3D
+      </button>
+      <button class="glass-pill" id="btn-cover-guestbook" type="button">
+        <span>💌</span> Wishes <span class="count-chip" data-wish-count>0</span>
+      </button>
+      <button class="glass-pill" id="btn-cover-videos" type="button">
+        <span>🎬</span> Videos
+      </button>
+    </div>
+
+    <div class="cover-tip">
+      <span class="live-views-pill">👀 <strong data-view-count>0</strong> views</span>
+      <span>• Move cursor or tilt card • Tap ❤️ to send birthday love!</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       INTERACTIVE CINEMA & 3D EXPLORER HUD
+       ========================================================= -->
+  <div id="hud" class="hud hidden">
+    <!-- Top Header Bar -->
+    <header class="hud-top">
+      <div class="brand-badge">
+        <div class="brand-crown">👑</div>
+        <div class="brand-text">
+          <div class="brand-name">Nithik Prabu <span class="age-pill">2nd Birthday</span></div>
+          <div class="brand-chapter" id="hud-chapter-label">Chapter 1 • The Little Prince Turns Two</div>
+        </div>
+      </div>
+
+      <nav class="hud-toolbar" aria-label="Birthday experience controls">
+        <button class="tool-btn hud-like-btn" id="btn-hud-like" title="Tap to Like & Bless Nithik!" type="button">
+          <span class="heart-ico">🤍</span>
+          <span class="always-num" data-like-count>0</span>
+        </button>
+        <button class="tool-btn" id="btn-guestbook" title="Live Likes, Views & Birthday Wishes Wall" type="button">
+          <span class="icon">💌</span>
+          <span class="label">Wishes</span>
+          <span class="mini-badge" data-wish-count>0</span>
+        </button>
+        <button class="tool-btn" id="btn-music" title="Toggle Birthday Music" type="button">
+          <span class="icon">🎵</span>
+          <span class="label">Music</span>
+        </button>
+        <button class="tool-btn" id="btn-fireworks" title="Launch 3D Fireworks" type="button">
+          <span class="icon">🎇</span>
+          <span class="label">Fireworks</span>
+        </button>
+        <button class="tool-btn" id="btn-videos" title="Watch Nithik's Real Videos" type="button">
+          <span class="icon">🎬</span>
+          <span class="label">Videos</span>
+        </button>
+        <button class="tool-btn" id="btn-wish" title="Personalize Card Message" type="button">
+          <span class="icon">✍️</span>
+          <span class="label">Card Text</span>
+        </button>
+        <button class="tool-btn record-btn" id="btn-record" title="Record Downloadable Birthday Video" type="button">
+          <span class="rec-dot"></span>
+          <span class="label" id="record-label">Record</span>
+        </button>
+        <button class="tool-btn icon-only" id="btn-close-card" title="Close Back to 3D Card Cover" type="button">
+          <span class="icon">📖</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Floating Recording Indicator -->
+    <div id="recording-banner" class="recording-banner hidden" role="status">
+      <span class="rec-pulse"></span>
+      <span>Recording Birthday Video (<span id="rec-timer">0:00</span>)</span>
+      <button id="btn-stop-record-inline" type="button">Stop &amp; Save</button>
+    </div>
+
+    <!-- Chapter 5 Interactive Wish Card Plaque (Floating Glass Overlay when Candle Blown or Inspecting Wish) -->
+    <aside id="wish-plaque" class="wish-plaque hidden" aria-live="polite">
+      <button class="plaque-close" id="btn-close-plaque" type="button" aria-label="Hide wish card">✕</button>
+      <div class="plaque-badge">✨ WISH MADE • HAPPY 2ND BIRTHDAY ✨</div>
+      <h2 class="plaque-title" id="plaque-title">Dear Nithik Prabu,</h2>
+      <p class="plaque-body" id="plaque-body">
+        Watching you grow over these two wondrous years has been the greatest gift of our lives. May your days always sparkle with laughter, fearless adventures, sweet surprises, and boundless blessings. Happy 2nd Birthday, our little prince!
+      </p>
+      <div class="plaque-sign" id="plaque-sign">— With Endless Love, Your Whole Family 💛</div>
+      <div class="plaque-live-row">
+        <span>❤️ <strong data-like-count>0</strong> Likes</span>
+        <span>•</span>
+        <span>👀 <strong data-view-count>0</strong> Views</span>
+        <span>•</span>
+        <span>💌 <strong data-wish-count>0</strong> Wishes</span>
+      </div>
+      <div class="plaque-actions">
+        <button class="gold-mini-btn" id="btn-plaque-like" type="button">❤️ Send Like</button>
+        <button class="glass-mini-btn" id="btn-plaque-fireworks" type="button">🎇 Fireworks</button>
+        <button class="glass-mini-btn" id="btn-plaque-relight" type="button">🔥 Relight</button>
+      </div>
+    </aside>
+
+    <!-- Cinematic Subtitle Overlay + Contextual Hint + Cake Controls (Stacked cleanly, zero overlap!) -->
+    <div class="cinema-caption-wrap" id="cinema-caption-wrap">
+      <!-- Chapter 5 Interactive Cake Action Bar -->
+      <div id="cake-controls" class="cake-controls hidden">
+        <button class="blow-candle-btn" id="btn-blow-candle" type="button">
+          <span>🌬️</span> Blow Out the "2" Candle &amp; Make a Wish!
+        </button>
+        <button class="mic-blow-btn" id="btn-mic-blow" type="button" title="Blow softly into your microphone to extinguish the candle!">
+          <span>🎤</span> Blow via Mic
+        </button>
+        <button class="relight-btn hidden" id="btn-relight-candle" type="button">
+          <span>🔥</span> Relight Candle
+        </button>
+      </div>
+
+      <div class="action-hint" id="action-hint">🎈 Tap any floating balloon to pop it • Drag to orbit in 3D</div>
+      <div class="story-caption" id="story-caption">
+        <div class="caption-kicker" id="caption-kicker">CHAPTER I</div>
+        <h2 class="caption-title" id="caption-title">The Little Prince Turns Two</h2>
+        <p class="caption-text" id="caption-text">Welcome to Nithik Prabu’s enchanted golden celebration under the starlight.</p>
+      </div>
+    </div>
+
+    <!-- Bottom Interactive Movie Timeline Scrubber -->
+    <footer class="cinema-bar" aria-label="Interactive Video Timeline">
+      <button class="play-toggle-btn" id="btn-play-pause" type="button" title="Play / Pause Interactive Movie">
+        <span id="play-icon">⏸</span>
+      </button>
+
+      <div class="timeline-track-area">
+        <div class="chapter-pills" id="chapter-pills">
+          <button class="ch-pill active" data-chapter="0" type="button"><span class="ch-num">1</span> Stage</button>
+          <button class="ch-pill" data-chapter="1" type="button"><span class="ch-num">2</span> Miracle</button>
+          <button class="ch-pill" data-chapter="2" type="button"><span class="ch-num">3</span> Family</button>
+          <button class="ch-pill" data-chapter="3" type="button"><span class="ch-num">4</span> Rockstar</button>
+          <button class="ch-pill" data-chapter="4" type="button"><span class="ch-num">5</span> Wish 🎂</button>
+        </div>
+
+        <div class="scrubber-row">
+          <span class="time-code" id="time-current">0:00</span>
+          <input type="range" id="timeline-scrubber" min="0" max="1000" value="0" aria-label="Movie timeline scrubber" />
+          <span class="time-code" id="time-total">1:15</span>
+        </div>
+      </div>
+
+      <button class="reset-view-btn" id="btn-reset-camera" type="button" title="Recenter Camera">
+        🎯
+      </button>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       PHOTO MEMORY LIGHTBOX MODAL
+       ========================================================= -->
+  <div id="photo-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-photo-title">
+    <div class="modal-card photo-modal-card">
+      <button class="modal-close" id="btn-close-photo" type="button" aria-label="Close memory">✕</button>
+      <div class="photo-modal-frame">
+        <img id="modal-photo-img" alt="Nithik Memory" />
+      </div>
+      <div class="photo-modal-info">
+        <div class="modal-kicker" id="modal-photo-chapter">MEMORY GALLERY</div>
+        <h3 id="modal-photo-title">Memory Title</h3>
+        <p id="modal-photo-caption">Memory description</p>
+        <div class="modal-nav-row">
+          <button class="glass-mini-btn" id="btn-prev-photo" type="button">← Previous</button>
+          <span class="photo-counter" id="photo-counter">1 / 19</span>
+          <button class="glass-mini-btn" id="btn-next-photo" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIVE VIDEO MEMORIES CINEMA MODAL
+       ========================================================= -->
+  <div id="video-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="video-modal-heading">
+    <div class="modal-card video-modal-card">
+      <button class="modal-close" id="btn-close-video" type="button" aria-label="Close videos">✕</button>
+      <div class="modal-kicker">✦ LIVE MEMORY CINEMA ✦</div>
+      <h3 id="video-modal-heading">Nithik’s Special Video Moments</h3>
+      <p class="video-modal-sub">Two heartwarming real-life clips of our curious little explorer</p>
+
+      <div class="video-grid">
+        <div class="video-tile">
+          <div class="video-shell">
+            <video id="vid-1" controls playsinline preload="none" data-src="assets/video_wonder.mp4"></video>
+          </div>
+          <div class="video-caption">
+            <strong>Golden Eyes Full of Wonder</strong>
+            <span>Admiring the towering golden altar with pure awe</span>
+          </div>
+        </div>
+        <div class="video-tile">
+          <div class="video-shell">
+            <video id="vid-2" controls playsinline preload="none" data-src="assets/video_explorer.mp4"></video>
+          </div>
+          <div class="video-caption">
+            <strong>Brave Little Footsteps</strong>
+            <span>Trotting happily down the grand aisle on his own adventure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PERSONALIZE WISH MODAL
+       ========================================================= -->
+  <div id="wish-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="wish-modal-heading">
+    <div class="modal-card wish-modal-card">
+      <button class="modal-close" id="btn-close-wish" type="button" aria-label="Close wish editor">✕</button>
+      <div class="modal-kicker">✍️ PERSONALIZE KEEPSAKE</div>
+      <h3 id="wish-modal-heading">Customize Nithik’s Birthday Card</h3>
+      <form id="wish-form" class="wish-form">
+        <label>
+          Greeting Headline
+          <input type="text" id="input-wish-title" maxlength="60" value="Dear Nithik Prabu," />
+        </label>
+        <label>
+          Heartfelt Birthday Message
+          <textarea id="input-wish-body" rows="4" maxlength="380"></textarea>
+        </label>
+        <label>
+          Signed With Love By
+          <input type="text" id="input-wish-sign" maxlength="70" value="— With Endless Love, Your Whole Family 💛" />
+        </label>
+        <div class="wish-form-actions">
+          <button type="submit" class="gold-mini-btn">Save &amp; Update Card ✨</button>
+          <button type="button" class="glass-mini-btn" id="btn-copy-link">🔗 Copy Custom Wish Link</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIVE LIKES, VIEWS & BIRTHDAY WISHES GUESTBOOK MODAL
+       ========================================================= -->
+  <div id="guestbook-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guestbook-heading">
+    <div class="modal-card guestbook-modal-card">
+      <button class="modal-close" id="btn-close-guestbook" type="button" aria-label="Close wishes wall">✕</button>
+      <div class="modal-kicker">✦ LIVE CELEBRATION LOVE ✦</div>
+      <h3 id="guestbook-heading">Likes &amp; Birthday Wishes for Nithik</h3>
+
+      <div class="live-stats-grid">
+        <div class="stat-tile stat-likes">
+          <div class="stat-num" data-like-count>0</div>
+          <div class="stat-label">❤️ Likes</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-num" data-view-count>0</div>
+          <div class="stat-label">👀 Views</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-num" data-wish-count>0</div>
+          <div class="stat-label">💌 Wishes</div>
+        </div>
+      </div>
+
+      <div class="guestbook-like-bar">
+        <button class="blow-candle-btn compact-like-cta" id="btn-modal-like" type="button">
+          <span class="heart-ico">🤍</span>
+          <span class="like-text">Tap to Like &amp; Bless Nithik!</span>
+        </button>
+        <button class="glass-mini-btn" id="btn-refresh-stats" type="button">🔄 Refresh</button>
+      </div>
+
+      <form id="guestbook-form" class="guestbook-form">
+        <div class="gb-form-title">✍️ Leave a Birthday Wish for Nithik Prabu</div>
+        <input type="text" id="gb-name" maxlength="42" placeholder="Your Name (e.g., Uncle Raj, Priya)" required />
+        <textarea id="gb-message" rows="2" maxlength="240" placeholder="Write a sweet 2nd birthday blessing for Nithik..." required></textarea>
+        <button type="submit" class="gold-mini-btn gb-submit-btn" id="btn-gb-submit">Send Birthday Wish &amp; ❤️ Like</button>
+      </form>
+
+      <div class="gb-wall-header">Recent Birthday Wishes</div>
+      <div id="guestbook-list" class="guestbook-list">
+        <div class="gb-empty">Be the first to leave a birthday blessing for Nithik! ✨</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <!-- Scripts (Classic UMD order -> 100% works offline via file:// AND http://!) -->
+  <script src="lib/three.min.js"></script>
+  <script src="assets/photos.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scene3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
